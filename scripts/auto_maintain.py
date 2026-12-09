@@ -59,7 +59,7 @@ def git_push_if_changed():
     if status:
         subprocess.run(["git", "add", "."], check=False)
         subprocess.run(["git", "commit", "-m", f"chore(autopilot): auto-sync summaries and MVP hub ({datetime.now().strftime('%Y-%m-%d')})"], check=False)
-        subprocess.run(["git", "push", "origin", "main"], check=False)
+        subprocess.run(["git", "push", "origin", "HEAD:main"], check=False)
         print("[OK] Committed and pushed updates to GitHub.")
     else:
         print("[OK] Workspace clean — no new changes to push.")
@@ -68,3 +68,4 @@ if __name__ == "__main__":
     sync_new_summaries()
     rebuild_hub_links()
     git_push_if_changed()
+

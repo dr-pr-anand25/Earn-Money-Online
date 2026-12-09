@@ -1,7 +1,7 @@
 ﻿name: Deploy Unified MVP Hub to GitHub Pages
 on:
   push:
-    branches: [ main ]
+    branches: [ main, master ]
   workflow_dispatch:
 permissions:
   contents: read
@@ -28,3 +28,4 @@ jobs:
           path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
+

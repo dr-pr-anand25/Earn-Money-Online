@@ -1,21 +1,12 @@
-name: Deploy to GitHub Pages
-
+﻿name: Deploy Unified MVP Hub to GitHub Pages
 on:
   push:
-    branches: [main, master]
-    paths:
-      - 'mvp_01_gym_fit_calculator/src/**'
+    branches: [ main ]
   workflow_dispatch:
-
 permissions:
   contents: read
   pages: write
   id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: false
-
 jobs:
   deploy:
     environment:
@@ -23,17 +14,17 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup Pages
-        uses: actions/configure-pages@v4
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+      - uses: actions/checkout@v4
+      - name: Stage Root Hub and All MVPs
+        run: |
+          mkdir -p _site
+          cp index.html _site/
+          [ -f monetization_config.json ] && cp monetization_config.json _site/ || true
+          for d in mvp_*/; do
+            [ -d "$d" ] && cp -r "$d" "_site/$d"
+          done
+      - uses: actions/upload-pages-artifact@v3
         with:
-          path: mvp_01_gym_fit_calculator/src
-
-      - name: Deploy to GitHub Pages
-        id: deployment
+          path: _site
+      - id: deployment
         uses: actions/deploy-pages@v4

@@ -1,0 +1,53 @@
+/* Content Script Styles for Gym Fit Button */
+
+#gym-fit-check-btn {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.3s ease, transform 0.3s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+#gym-fit-check-btn:hover {
+  background: #2d2d4a !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3) !important;
+}
+
+#gym-fit-check-btn:active {
+  transform: translateY(0) !important;
+}
+
+#gym-fit-check-btn svg {
+  flex-shrink: 0;
+}
+
+/* Dark mode support for the button */
+@media (prefers-color-scheme: dark) {
+  #gym-fit-check-btn {
+    background: #f0f0f5;
+    color: #1a1a2e;
+  }
+  #gym-fit-check-btn:hover {
+    background: #e0e0ea !important;
+  }
+}
+
+/* Ensure button stays on top */
+#gym-fit-check-btn {
+  z-index: 2147483647 !important;
+}
+
+/* Animation for button appearance */
+@keyframes gymFitSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+#gym-fit-check-btn {
+  animation: gymFitSlideIn 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}

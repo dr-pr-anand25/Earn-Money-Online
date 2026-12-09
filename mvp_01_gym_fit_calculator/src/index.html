@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Home Gym Fit Calculator - Find out if your dream rack, bench, and equipment will fit in your space with proper clearances. Verified manufacturer specs, affiliate links included.">
+  <meta name="theme-color" content="#1a1a2e">
+  <title>Home Gym Fit Calculator | Will It Fit?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-content">
+        <a href="/" class="logo">
+          <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+          <span class="logo-text">GymFit</span>
+        </a>
+        <nav class="header-nav">
+          <a href="#calculator" class="nav-link">Calculator</a>
+          <a href="#how-it-works" class="nav-link">How It Works</a>
+          <a href="https://github.com/yourusername/gym-fit-calculator" target="_blank" rel="noopener" class="nav-link">GitHub</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="calculator" class="calculator-section">
+      <div class="container">
+        <div class="calculator-grid">
+          <!-- Input Panel -->
+          <aside class="input-panel" aria-labelledby="input-title">
+            <header class="panel-header">
+              <h1 id="input-title">Your Space</h1>
+              <p class="panel-subtitle">Enter your room dimensions to find equipment that fits</p>
+            </header>
+
+            <div id="error-message" class="error-message" role="alert" style="display: none;"></div>
+
+            <form id="space-form" class="space-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="unit-toggle" class="toggle-label">
+                    <input type="checkbox" id="unit-toggle" class="toggle-input">
+                    <span class="toggle-slider"></span>
+                    <span class="toggle-text">Metric (cm)</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="width">Width (inches)</label>
+                  <input type="number" id="width" name="width" min="40" max="600" step="1" required
+                         placeholder="e.g., 240" aria-describedby="width-help">
+                  <span id="width-help" class="form-help">Wall-to-wall width</span>
+                </div>
+                <div class="form-group">
+                  <label for="depth">Depth (inches)</label>
+                  <input type="number" id="depth" name="depth" min="40" max="600" step="1" required
+                         placeholder="e.g., 240" aria-describedby="depth-help">
+                  <span id="depth-help" class="form-help">Wall-to-wall depth</span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="ceiling-height">Ceiling Height (inches)</label>
+                  <input type="number" id="ceiling-height" name="ceilingHeight" min="72" max="180" step="1" required
+                         placeholder="e.g., 96" aria-describedby="height-help">
+                  <span id="height-help" class="form-help">Floor to ceiling (standard = 96")</span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group preset-group">
+                  <label>Quick Presets</label>
+                  <div class="preset-buttons">
+                    <button type="button" class="preset-btn" data-width="144" data-depth="144" data-height="96" title="12x12 ft room">12×12 ft</button>
+                    <button type="button" class="preset-btn" data-width="240" data-depth="240" data-height="96" title="20x20 ft garage">20×20 ft</button>
+                    <button type="button" class="preset-btn" data-width="192" data-depth="240" data-height="96" title="16x20 ft basement">16×20 ft</button>
+                    <button type="button" class="preset-btn" data-width="120" data-depth="144" data-height="84" title="10x12 ft low ceiling">10×12 ft (7')</button>
+                  </div>
+                </div>
+              </div>
+
+              <button type="submit" id="btn-analyze" class="btn btn-primary btn-full">
+                <span class="btn-text">Check Fit</span>
+                <span class="btn-loading" style="display: none;">
+                  <svg class="spinner" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3" fill="none" stroke-dasharray="30 60"/></svg>
+                  Analyzing...
+                </span>
+              </button>
+            </form>
+
+            <div id="loading" class="loading-overlay" style="display: none;">
+              <div class="loading-content">
+                <svg class="spinner-large" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3" fill="none" stroke-dasharray="30 60"/></svg>
+                <p>Checking 9 racks against your space...</p>
+                <p class="loading-hint">Verifying manufacturer specs & clearances</p>
+              </div>
+            </div>
+
+            <div class="disclaimer">
+              <p><strong>Data Source:</strong> Manufacturer spec sheets (Rogue, Titan, Rep, PRx, Sorinex, Hammer Strength). Clearances are minimums for safe operation. Always measure your actual space before purchasing.</p>
+            </div>
+          </aside>
+
+          <!-- Results Panel -->
+          <section id="results-section" class="results-panel" aria-labelledby="results-title" style="display: none;">
+            <header class="panel-header">
+              <h2 id="results-title">Your Results</h2>
+              <div class="header-actions">
+                <button id="btn-print" class="btn btn-ghost btn-sm" title="Print results">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M10 6h4v4h-4z"/></svg>
+                </button>
+                <button id="btn-share" class="btn btn-ghost btn-sm" title="Share results">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l1.41 1.41M15.49 10.51l1.41 1.41M12 12h.01"/></svg>
+                </button>
+                <button id="btn-save" class="btn btn-ghost btn-sm" title="Save as JSON">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+                </button>
+              </div>
+            </header>
+
+            <!-- Summary Cards -->
+            <div id="summary-cards" class="summary-cards" role="region" aria-label="Summary"></div>
+
+            <!-- Tab Navigation -->
+            <nav class="tab-nav" role="tablist" aria-label="Result categories">
+              <button class="tab-btn active" data-tab="overview" role="tab" aria-selected="true">Overview</button>
+              <button class="tab-btn" data-tab="details" role="tab" aria-selected="false">Full Build Details</button>
+            </nav>
+
+            <!-- Tab Panels -->
+            <div id="tab-overview" class="tab-panel" role="tabpanel" aria-labelledby="overview-tab">
+              <div id="rack-results" class="results-list"></div>
+            </div>
+
+            <div id="tab-details" class="tab-panel" role="tabpanel" aria-labelledby="details-tab" style="display: none;">
+              <div id="detailed-results" class="detailed-results"></div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+      <div class="container">
+        <h2>How It Works</h2>
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-number">1</div>
+            <h3>Measure Your Space</h3>
+            <p>Grab a tape measure. Get width, depth, and ceiling height in inches (or cm). Don't guess — measure twice.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">2</div>
+            <h3>We Check 9+ Racks</h3>
+            <p>Our database has verified specs from Rogue, Titan, Rep, PRx, Sorinex, and Hammer Strength. Real manufacturer data, not estimates.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">3</div>
+            <h3>Get Exact Clearances</h3>
+            <p>We calculate required space including working clearances (front, back, sides, above). You see exactly what fits and what doesn't.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">4</div>
+            <h3>Complete Build List</h3>
+            <p>See compatible benches, flooring options, accessories, barbells, and plates — with affiliate links to buy at the moment of intent.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why This Tool Section -->
+    <section class="why-this-tool">
+      <div class="container">
+        <h2>Why This Tool?</h2>
+        <div class="features-grid">
+          <div class="feature">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </div>
+            <h3>Verified Specs, Not Estimates</h3>
+            <p>Every dimension comes from manufacturer PDF spec sheets. We enforce a "do not estimate" rule — AI hallucinations break trust and waste money.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3>Proper Clearances Included</h3>
+            <p>A 53" wide rack needs 77"+ of room width (12" each side for loading plates). We calculate this automatically so you don't buy a rack that traps you.</p>
+          </article>
+          <div class="feature">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Privacy First</h3>
+            <p>Runs entirely in your browser. No account, no tracking, no data sent to servers. Your space dimensions stay on your device.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12V7H5v5"/><path d="M21 12l-9 9-9-9"/><path d="M5 7l9 9"/></svg>
+            </div>
+            <h3>Install as App</h3>
+            <p>Add to home screen on mobile or install as Chrome extension. Works offline once loaded.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="/" class="logo">
+            <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+            <span class="logo-text">GymFit</span>
+          </a>
+          <p>Home Gym Fit Calculator — Verified specs, real clearances, affiliate links at purchase intent.</p>
+        </div>
+        <nav class="footer-nav">
+          <a href="#calculator">Calculator</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="https://github.com/yourusername/gym-fit-calculator" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:feedback@gymfitcalc.com">Feedback</a>
+        </nav>
+        <div class="footer-disclaimer">
+          <p>Affiliate links earn commission at no extra cost to you. Data verified as of 2026-12-09. Always confirm specs before purchasing.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="calculator.js"></script>
+  <script src="ui.js"></script>
+  <script>
+    // Preset button handlers
+    document.querySelectorAll('.preset-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.getElementById('width').value = btn.dataset.width;
+        document.getElementById('depth').value = btn.dataset.depth;
+        document.getElementById('ceiling-height').value = btn.dataset.height;
+
+        // Update active state
+        document.querySelectorAll('.preset-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+
+    // Service Worker for PWA
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js').catch(() => {});
+    }
+  </script>
+</body>
+</html>

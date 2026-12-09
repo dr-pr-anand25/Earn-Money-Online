@@ -1,0 +1,36 @@
+{
+  "name": "Home Gym Fit Calculator",
+  "short_name": "GymFit",
+  "description": "Find out if your dream rack, bench, and equipment will fit in your space with proper clearances. Verified manufacturer specs.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#1a1a2e",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["utilities", "health", "lifestyle"],
+  "shortcuts": [
+    {
+      "name": "Calculate Fit",
+      "short_name": "Calculate",
+      "description": "Check if equipment fits your space",
+      "url": "/",
+      "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }]
+    }
+  ],
+  "prefer_related_applications": false
+}

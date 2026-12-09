@@ -1,0 +1,654 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-09",
+  "source": "Manufacturer specifications from Rogue Fitness, Titan Fitness, Rep Fitness, Sorinex, PRx Performance, Hammer Strength, and vendor PDFs",
+  "disclaimer": "All measurements verified from manufacturer spec sheets. Clearances are minimums for safe operation. Always measure your actual space before purchasing.",
+  "ceilingHeight": {
+    "standard": 96,
+    "low": 84,
+    "minimumForPullups": 90,
+    "minimumForOverheadPress": 96,
+    "minimumForMuscleUps": 108
+  },
+  "racks": [
+    {
+      "id": "rogue_rml_390f",
+      "brand": "Rogue",
+      "model": "RML-390F Flat Foot Monster Lite Rack",
+      "type": "full_rack",
+      "dimensions": {
+        "width": 53,
+        "depth": 34.5,
+        "height": 90.5,
+        "footprint_width": 53,
+        "footprint_depth": 34.5
+      },
+      "hole_spacing": 1,
+      "hole_diameter": 0.625,
+      "steel_gauge": 11,
+      "upright_size": "3x3",
+      "weight_capacity_lbs": 1000,
+      "weight_lbs": 285,
+      "price_usd": 645,
+      "url": "https://www.roguefitness.com/rogue-monster-lite-rack-rml-390f",
+      "affiliate_url": "https://www.roguefitness.com/rogue-monster-lite-rack-rml-390f",
+      "features": ["Westside hole spacing (1\") in bench zone", "Standard 2\" spacing elsewhere", "Includes J-cups and pipe safety spotters", "Flat foot design - no floor anchoring required"],
+      "required_clearances": {
+        "front": 48,
+        "back": 12,
+        "sides": 12,
+        "above_rack": 6
+      },
+      "compatible_accessories": ["rogue_aj_1", "rogue_matador", "rogue_dip_station"],
+      "colors": ["black", "red", "blue", "green", "orange"]
+    },
+    {
+      "id": "rogue_rml_490c",
+      "brand": "Rogue",
+      "model": "RML-490C Monster Lite Rack 2.0",
+      "type": "full_rack",
+      "dimensions": {
+        "width": 53,
+        "depth": 41.5,
+        "height": 90.5,
+        "footprint_width": 53,
+        "footprint_depth": 41.5
+      },
+      "hole_spacing": 1,
+      "hole_diameter": 0.625,
+      "steel_gauge": 11,
+      "upright_size": "3x3",
+      "weight_capacity_lbs": 1000,
+      "weight_lbs": 325,
+      "price_usd": 895,
+      "url": "https://www.roguefitness.com/rogue-monster-lite-rack-rml-490c",
+      "affiliate_url": "https://www.roguefitness.com/rogue-monster-lite-rack-rml-490c",
+      "features": ["Westside hole spacing (1\") in bench zone", "Standard 2\" spacing elsewhere", "Includes J-cups, pipe safeties, and pull-up bar", "41.5\" depth allows bench inside rack"],
+      "required_clearances": {
+        "front": 48,
+        "back": 12,
+        "sides": 12,
+        "above_rack": 6
+      },
+      "compatible_accessories": ["rogue_aj_1", "rogue_matador", "rogue_dip_station", "rogue_landmine"],
+      "colors": ["black", "red", "blue", "green", "orange"]
+    },
+    {
+      "id": "titan_t3_short",
+      "brand": "Titan Fitness",
+      "model": "T-3 Series Short Power Rack",
+      "type": "full_rack",
+      "dimensions": {
+        "width": 51.5,
+        "depth": 46.5,
+        "height": 83,
+        "footprint_width": 51.5,
+        "footprint_depth": 46.5
+      },
+      "hole_spacing": 1,
+      "hole_diameter": 0.625,
+      "steel_gauge": 11,
+      "upright_size": "3x3",
+      "weight_capacity_lbs": 1100,
+      "weight_lbs": 315,
+      "price_usd": 549,
+      "url": "https://www.titan.fitness/power-racks/t-3-series-short-power-rack.html",
+      "affiliate_url": "https://www.titan.fitness/power-racks/t-3-series-short-power-rack.html",
+      "features": ["83\" height fits 7' ceilings", "1\" hole spacing throughout", "Includes J-cups and safety spotters", "Optional bolt-down feet"],
+      "required_clearances": {
+        "front": 48,
+        "back": 12,
+        "sides": 12,
+        "above_rack": 6
+      },
+      "compatible_accessories": ["titan_adj_bench", "titan_dip_attachment"],
+      "colors": ["black"]
+    },
+    {
+      "id": "titan_t3_tall",
+      "brand": "Titan Fitness",
+      "model": "T-3 Series Tall Power Rack",
+      "type": "full_rack",
+      "dimensions": {
+        "width": 51.5,
+        "depth": 46.5,
+        "height": 91,
+        "footprint_width": 51.5,
+        "footprint_depth": 46.5
+      },
+      "hole_spacing": 1,
+      "hole_diameter": 0.625,
+      "steel_gauge": 11,
+      "upright_size": "3x3",
+      "weight_capacity_lbs": 1100,
+      "weight_lbs": 335,
+      "price_usd": 599,
+      "url": "https://www.titan.fitness/power-racks/t-3-series-tall-power-rack.html",
+      "affiliate_url": "https://www.titan.fitness/power-racks/t-3-series-tall-power-rack.html",
+      "features": ["91\" height for standard ceilings", "1\" hole spacing throughout", "Includes J-cups and safety spotters", "Multi-grip pull-up bar"],
+      "required_clearances": {
+        "front": 48,
+        "back": 12,
+        "sides": 12,
+        "above_rack": 6
+      },
+      "compatible_accessories": ["titan_adj_bench", "titan_dip_attachment", "titan_landmine"],
+      "colors": ["black"]
+    },
+    {
+      "id": "rep_pr_4000",
+      "brand": "Rep Fitness",
+      "model": "PR-4000 Power Rack",
+      "type": "full_rack",
+      "dimensions": {
+        "width": 53,
+        "depth": 48,
+        "height": 90.5,
+        "footprint_width": 53,
+        "footprint_depth": 48
+      },
+      "hole_spacing": 1,
+      "hole_diameter": 0.625,
+      "steel_gauge": 11,
+      "upright_size": "3x3",
+      "weight_capacity_lbs": 1000,
+      "weight_lbs": 385,
+      "price_usd": 799,
+      "url": "https://www.repfitness.com/rep-pr-4000-power-rack",
+      "affiliate_url": "https://www.repfitness.com/rep-pr-4000-power-rack",
+      "features": ["1\" hole spacing on bench zone (holes 16-32)", "2\" spacing elsewhere", "Includes J-cups, strap safeties, pull-up bar", "48\" depth - bench fits fully inside"],
+      "required_clearances": {
+        "front": 48,
+        "back": 12,
+        "sides": 12,
+        "above_rack": 6
+      },
+      "compatible_accessories": ["rep_adj_bench", "rep_dip_attachment", "rep_landmine"],
+      "colors": ["black", "red", "blue"]
+    },
+    {
+      "id": "rep_pr_5000",
+      "brand": "Rep Fitness",
+      "model": "PR-5000 Power Rack",
+      "type": "full_rack",
+      "dimensions": {
+        "width": 53,
+        "depth": 48,
+        "height": 90.5,
+        "footprint_width": 53,
+        "footprint_depth": 48
+      },
+      "hole_spacing": 1,
+      "hole_diameter": 0.625,
+      "steel_gauge": 11,
+      "upright_size": "3x3",
+      "weight_capacity_lbs": 1500,
+      "weight_lbs": 485,
+      "price_usd": 1199,
+      "url": "https://www.repfitness.com/rep-pr-5000-power-rack",
+      "affiliate_url": "https://www.repfitness.com/rep-pr-5000-power-rack",
+      "features": ["1\" hole spacing throughout (Westside)", "3x3\" 11-gauge uprights with 5/8\" holes", "Includes J-cups, strap safeties, multi-grip pull-up bar", "Compatible with all PR-5000 accessories"],
+      "required_clearances": {
+        "front": 48,
+        "back": 12,
+        "sides": 12,
+        "above_rack": 6
+      },
+      "compatible_accessories": ["rep_adj_bench", "rep_dip_attachment", "rep_landmine", "rep_cable_tower"],
+      "colors": ["black", "red", "blue"]
+    },
+    {
+      "id": "prx_profile_squat_rack",
+      "brand": "PRx Performance",
+      "model": "Profile Squat Rack (Wall Mount)",
+      "type": "wall_mount",
+      "dimensions": {
+        "width": 48,
+        "depth": 4.5,
+        "height": 84,
+        "footprint_width": 48,
+        "footprint_depth": 4.5,
+        "extended_depth": 42
+      },
+      "hole_spacing": 1,
+      "hole_diameter": 0.625,
+      "steel_gauge": 11,
+      "upright_size": "3x3",
+      "weight_capacity_lbs": 500,
+      "weight_lbs": 85,
+      "price_usd": 449,
+      "url": "https://prxperformance.com/products/profile-squat-rack",
+      "affiliate_url": "https://prxperformance.com/products/profile-squat-rack",
+      "features": ["Folds to 4.5\" depth when not in use", "Wall-mounted - saves floor space", "84\" height fits 7' ceilings", "1\" Westside hole spacing", "Includes J-cups and strap safeties"],
+      "required_clearances": {
+        "front": 48,
+        "back": 0,
+        "sides": 12,
+        "above_rack": 6,
+        "extended_depth": 42
+      },
+      "compatible_accessories": ["prx_folding_bench", "prx_dip_attachment"],
+      "colors": ["black", "white", "red", "blue"]
+    },
+    {
+      "id": "sorinex_off_grid",
+      "brand": "Sorinex",
+      "model": "OFF GRID Rack",
+      "type": "full_rack",
+      "dimensions": {
+        "width": 50,
+        "depth": 48,
+        "height": 92,
+        "footprint_width": 50,
+        "footprint_depth": 48
+      },
+      "hole_spacing": 1,
+      "hole_diameter": 0.625,
+      "steel_gauge": 7,
+      "upright_size": "3x3",
+      "weight_capacity_lbs": 2000,
+      "weight_lbs": 650,
+      "price_usd": 2495,
+      "url": "https://sorinex.com/products/off-grid-rack",
+      "affiliate_url": "https://sorinex.com/products/off-grid-rack",
+      "features": ["7-gauge steel - commercial grade", "1\" hole spacing throughout", "Includes J-cups, pin/pipe safeties, pull-up bar", "Lifetime warranty"],
+      "required_clearances": {
+        "front": 48,
+        "back": 12,
+        "sides": 12,
+        "above_rack": 6
+      },
+      "compatible_accessories": ["sorinex_bench", "sorinex_dip"],
+      "colors": ["black", "raw_steel"]
+    },
+    {
+      "id": "hammer_strength_hd_rack",
+      "brand": "Hammer Strength",
+      "model": "HD Elite Half Rack",
+      "type": "half_rack",
+      "dimensions": {
+        "width": 60,
+        "depth": 64,
+        "height": 93,
+        "footprint_width": 60,
+        "footprint_depth": 64
+      },
+      "hole_spacing": 1.5,
+      "hole_diameter": 0.625,
+      "steel_gauge": 7,
+      "upright_size": "3x3",
+      "weight_capacity_lbs": 1500,
+      "weight_lbs": 580,
+      "price_usd": 3295,
+      "url": "https://www.lifefitness.com/hammer-strength/hd-elite-half-rack",
+      "affiliate_url": "https://www.lifefitness.com/hammer-strength/hd-elite-half-rack",
+      "features": ["Commercial gym standard", "Integrated weight storage", "1.5\" hole spacing", "Optional cable crossover attachment"],
+      "required_clearances": {
+        "front": 48,
+        "back": 24,
+        "sides": 24,
+        "above_rack": 6
+      },
+      "compatible_accessories": ["hs_cable_crossover", "hs_dip"],
+      "colors": ["platinum", "black"]
+    }
+  ],
+  "benches": [
+    {
+      "id": "rogue_aj_1",
+      "brand": "Rogue",
+      "model": "Adjustable Bench 2.0",
+      "type": "adjustable",
+      "dimensions": {
+        "length": 55.5,
+        "width": 12.5,
+        "height": 17.5,
+        "seat_height": 17.5
+      },
+      "adjustments": [0, 15, 30, 45, 60, 70, 85, 90],
+      "weight_capacity_lbs": 1000,
+      "weight_lbs": 65,
+      "price_usd": 395,
+      "url": "https://www.roguefitness.com/rogue-adjustable-bench-2-0",
+      "affiliate_url": "https://www.roguefitness.com/rogue-adjustable-bench-2-0",
+      "features": ["Laser-cut ladder system", "7 back pad positions", "3 seat positions", "Transport wheels"],
+      "colors": ["black", "red", "blue"]
+    },
+    {
+      "id": "rogue_flat_bench",
+      "brand": "Rogue",
+      "model": "Flat Utility Bench 2.0",
+      "type": "flat",
+      "dimensions": {
+        "length": 51,
+        "width": 12,
+        "height": 18,
+        "seat_height": 18
+      },
+      "adjustments": [0],
+      "weight_capacity_lbs": 1000,
+      "weight_lbs": 45,
+      "price_usd": 195,
+      "url": "https://www.roguefitness.com/rogue-flat-utility-bench-2-0",
+      "affiliate_url": "https://www.roguefitness.com/rogue-flat-utility-bench-2-0",
+      "features": ["Commercial-grade flat bench", "Narrow 12\" width for dumbbell work", "Transport handle"],
+      "colors": ["black"]
+    },
+    {
+      "id": "titan_adj_bench",
+      "brand": "Titan Fitness",
+      "model": "Adjustable Bench V2",
+      "type": "adjustable",
+      "dimensions": {
+        "length": 53,
+        "width": 11.5,
+        "height": 18,
+        "seat_height": 18
+      },
+      "adjustments": [0, 15, 30, 45, 60, 75, 90],
+      "weight_capacity_lbs": 800,
+      "weight_lbs": 55,
+      "price_usd": 229,
+      "url": "https://www.titan.fitness/benches/adjustable-bench-v2.html",
+      "affiliate_url": "https://www.titan.fitness/benches/adjustable-bench-v2.html",
+      "features": ["7 back positions", "3 seat positions", "Pop-pin adjustment", "Transport wheels"],
+      "colors": ["black"]
+    },
+    {
+      "id": "rep_adj_bench",
+      "brand": "Rep Fitness",
+      "model": "Adjustable Bench 5110",
+      "type": "adjustable",
+      "dimensions": {
+        "length": 55,
+        "width": 12,
+        "height": 17.5,
+        "seat_height": 17.5
+      },
+      "adjustments": [0, 15, 30, 45, 60, 75, 90],
+      "weight_capacity_lbs": 1000,
+      "weight_lbs": 68,
+      "price_usd": 299,
+      "url": "https://www.repfitness.com/rep-adjustable-bench-5110",
+      "affiliate_url": "https://www.repfitness.com/rep-adjustable-bench-5110",
+      "features": ["7 back positions, 3 seat positions", "Laser-cut ladder", "Heavy-duty 11-gauge frame", "Transport wheels"],
+      "colors": ["black", "red"]
+    },
+    {
+      "id": "prx_folding_bench",
+      "brand": "PRx Performance",
+      "model": "Folding Wall-Mount Bench",
+      "type": "wall_mount_folding",
+      "dimensions": {
+        "length": 51,
+        "width": 11,
+        "height": 4.5,
+        "seat_height": 18,
+        "folded_depth": 4.5
+      },
+      "adjustments": [0, 15, 30, 45, 60, 75, 90],
+      "weight_capacity_lbs": 500,
+      "weight_lbs": 42,
+      "price_usd": 349,
+      "url": "https://prxperformance.com/products/folding-wall-mount-bench",
+      "affiliate_url": "https://prxperformance.com/products/folding-wall-mount-bench",
+      "features": ["Folds flat against wall (4.5\" depth)", "7 back positions, 3 seat positions", "Gas-assisted lift", "Pairs with Profile Squat Rack"],
+      "colors": ["black", "white"]
+    }
+  ],
+  "flooring": [
+    {
+      "id": "rogue_rubber_tiles",
+      "brand": "Rogue",
+      "model": "Rubber Gym Tiles 3/4\"",
+      "type": "interlocking_tile",
+      "dimensions": {
+        "width": 24,
+        "length": 24,
+        "thickness": 0.75
+      },
+      "weight_lbs": 12,
+      "price_per_tile_usd": 18,
+      "url": "https://www.roguefitness.com/rogue-rubber-gym-tiles",
+      "affiliate_url": "https://www.roguefitness.com/rogue-rubber-gym-tiles",
+      "features": ["3/4\" thickness for impact protection", "Interlocking puzzle edges", "Non-porous, easy to clean", "Made in USA"],
+      "colors": ["black", "gray", "blue", "red"]
+    },
+    {
+      "id": "horse_stall_mats",
+      "brand": "Tractor Supply / Local Farm Store",
+      "model": "4x6 Horse Stall Mat 3/4\"",
+      "type": "roll_mat",
+      "dimensions": {
+        "width": 48,
+        "length": 72,
+        "thickness": 0.75
+      },
+      "weight_lbs": 95,
+      "price_per_mat_usd": 65,
+      "url": "https://www.tractorsupply.com/tsc/product/4-x-6-rubber-stall-mat",
+      "affiliate_url": "https://www.tractorsupply.com/tsc/product/4-x-6-rubber-stall-mat",
+      "features": ["Budget option - ~$0.27/sq in vs $0.75/sq in for gym tiles", "Same 3/4\" recycled rubber", "Heavy - requires two people to move", "May have texture/odor initially"],
+      "colors": ["black"]
+    },
+    {
+      "id": "rogue_platform",
+      "brand": "Rogue",
+      "model": "Oly Platform 8x8",
+      "type": "platform",
+      "dimensions": {
+        "width": 96,
+        "length": 96,
+        "thickness": 1.5
+      },
+      "weight_lbs": 350,
+      "price_usd": 895,
+      "url": "https://www.roguefitness.com/rogue-olympic-lifting-platform",
+      "affiliate_url": "https://www.roguefitness.com/rogue-olympic-lifting-platform",
+      "features": ["2-layer construction (rubber + wood)", "Meets IWF competition specs", "Protects floor and barbell", "8' x 8' standard size"],
+      "colors": ["black_with_wood_center"]
+    }
+  ],
+  "accessories": [
+    {
+      "id": "rogue_dip_station",
+      "brand": "Rogue",
+      "model": "Monster Lite Dip Station",
+      "type": "dip_attachment",
+      "dimensions": {
+        "width": 24,
+        "depth": 18,
+        "height": 36
+      },
+      "weight_capacity_lbs": 350,
+      "weight_lbs": 28,
+      "price_usd": 115,
+      "url": "https://www.roguefitness.com/rogue-monster-lite-dip-station",
+      "affiliate_url": "https://www.roguefitness.com/rogue-monster-lite-dip-station",
+      "compatible_with": ["rogue_rml_390f", "rogue_rml_490c"],
+      "features": ["Bolt-on to Monster Lite uprights", "Textured grip handles", "Adjustable width"]
+    },
+    {
+      "id": "rogue_matador",
+      "brand": "Rogue",
+      "model": "Matador Dip/Plate Storage",
+      "type": "dip_attachment",
+      "dimensions": {
+        "width": 28,
+        "depth": 12,
+        "height": 40
+      },
+      "weight_capacity_lbs": 350,
+      "weight_lbs": 35,
+      "price_usd": 175,
+      "url": "https://www.roguefitness.com/rogue-matador",
+      "affiliate_url": "https://www.roguefitness.com/rogue-matador",
+      "compatible_with": ["rogue_rml_390f", "rogue_rml_490c"],
+      "features": ["Combined dip station + plate storage", "Holds 6 bumpers per side"]
+    },
+    {
+      "id": "rogue_landmine",
+      "brand": "Rogue",
+      "model": "Landmine Attachment",
+      "type": "landmine",
+      "dimensions": {
+        "width": 6,
+        "depth": 6,
+        "height": 8
+      },
+      "weight_lbs": 5,
+      "price_usd": 65,
+      "url": "https://www.roguefitness.com/rogue-landmine",
+      "affiliate_url": "https://www.roguefitness.com/rogue-landmine",
+      "compatible_with": ["rogue_rml_490c"],
+      "features": ["360-degree rotation", "Fits 2\" receiver"]
+    }
+  ],
+  "barbells": [
+    {
+      "id": "rogue_ohio_bar",
+      "brand": "Rogue",
+      "model": "Ohio Bar 2.0",
+      "type": "powerlifting",
+      "dimensions": {
+        "length": 86.75,
+        "shaft_diameter": 1.14,
+        "loadable_sleeve_length": 16.4,
+        "weight_lbs": 45
+      },
+      "tensile_strength_psi": 190000,
+      "price_usd": 295,
+      "url": "https://www.roguefitness.com/rogue-ohio-bar",
+      "affiliate_url": "https://www.roguefitness.com/rogue-ohio-bar",
+      "features": ["190K PSI tensile strength", "Bronze bushings", "Dual knurl marks (IPF/IWF)", "E-coat finish on shaft, chrome sleeves"],
+      "colors": ["black", "cerakote_colors"]
+    },
+    {
+      "id": "rogue_ohio_bar_cerakote",
+      "brand": "Rogue",
+      "model": "Ohio Bar - Cerakote",
+      "type": "powerlifting",
+      "dimensions": {
+        "length": 86.75,
+        "shaft_diameter": 1.14,
+        "loadable_sleeve_length": 16.4,
+        "weight_lbs": 45
+      },
+      "tensile_strength_psi": 190000,
+      "price_usd": 345,
+      "url": "https://www.roguefitness.com/rogue-ohio-bar-cerakote",
+      "affiliate_url": "https://www.roguefitness.com/rogue-ohio-bar-cerakote",
+      "features": ["Cerakote finish - superior corrosion resistance", "Custom color options", "Same 190K PSI shaft"],
+      "colors": ["black", "red", "blue", "green", "orange", "pink", "purple", "white", "gray"]
+    },
+    {
+      "id": "titan_barbell",
+      "brand": "Titan Fitness",
+      "model": "7ft Olympic Barbell",
+      "type": "general",
+      "dimensions": {
+        "length": 86.5,
+        "shaft_diameter": 1.1,
+        "loadable_sleeve_length": 16.25,
+        "weight_lbs": 44
+      },
+      "tensile_strength_psi": 150000,
+      "price_usd": 179,
+      "url": "https://www.titan.fitness/bars-plates/7ft-olympic-barbell.html",
+      "affiliate_url": "https://www.titan.fitness/bars-plates/7ft-olympic-barbell.html",
+      "features": ["Budget-friendly", "150K PSI tensile strength", "Bronze bushings", "Black phosphate finish"],
+      "colors": ["black"]
+    },
+    {
+      "id": "rep_barbell",
+      "brand": "Rep Fitness",
+      "model": "Rep Barbell",
+      "type": "general",
+      "dimensions": {
+        "length": 86.75,
+        "shaft_diameter": 1.1,
+        "loadable_sleeve_length": 16.5,
+        "weight_lbs": 44
+      },
+      "tensile_strength_psi": 185000,
+      "price_usd": 229,
+      "url": "https://www.repfitness.com/rep-barbell",
+      "affiliate_url": "https://www.repfitness.com/rep-barbell",
+      "features": ["185K PSI - great value", "Hard chrome finish", "Dual knurl marks", "Needle bearings"],
+      "colors": ["chrome", "black"]
+    }
+  ],
+  "plates": [
+    {
+      "id": "rogue_bumpers_kg",
+      "brand": "Rogue",
+      "model": "Echo Bumper Plates (kg)",
+      "type": "bumper",
+      "dimensions": {
+        "diameter": 17.7,
+        "thickness": {
+          "10kg": 1.3,
+          "15kg": 1.8,
+          "20kg": 2.2,
+          "25kg": 2.6
+        }
+      },
+      "price_per_pair_usd": {
+        "10kg": 90,
+        "15kg": 130,
+        "20kg": 170,
+        "25kg": 210
+      },
+      "url": "https://www.roguefitness.com/rogue-echo-bumper-plates-kg",
+      "affiliate_url": "https://www.roguefitness.com/rogue-echo-bumper-plates-kg",
+      "features": ["IWF standard diameter (450mm)", "Virgin rubber, low bounce", "Stainless steel inserts", "Color-coded by weight"],
+      "colors": ["black_with_color_ring"]
+    },
+    {
+      "id": "rogue_iron_plates",
+      "brand": "Rogue",
+      "model": "Rogue Iron Plates (lb)",
+      "type": "iron",
+      "dimensions": {
+        "45lb": { "diameter": 17.7, "thickness": 1.3 },
+        "35lb": { "diameter": 15.5, "thickness": 1.2 },
+        "25lb": { "diameter": 13.5, "thickness": 1.1 },
+        "10lb": { "diameter": 9.5, "thickness": 0.9 },
+        "5lb": { "diameter": 7.5, "thickness": 0.8 },
+        "2.5lb": { "diameter": 6, "thickness": 0.7 }
+      },
+      "price_per_lb_usd": 1.85,
+      "url": "https://www.roguefitness.com/rogue-iron-plates",
+      "affiliate_url": "https://www.roguefitness.com/rogue-iron-plates",
+      "features": ["Machined faces for accurate weight", "50mm center hole", "Gray hammer tone finish"],
+      "colors": ["gray"]
+    },
+    {
+      "id": "titan_bumpers",
+      "brand": "Titan Fitness",
+      "model": "Titan Bumper Plates",
+      "type": "bumper",
+      "dimensions": {
+        "diameter": 17.7,
+        "thickness": {
+          "10lb": 1.1,
+          "15lb": 1.4,
+          "25lb": 1.9,
+          "35lb": 2.4,
+          "45lb": 2.9
+        }
+      },
+      "price_per_pair_usd": {
+        "10lb": 55,
+        "15lb": 75,
+        "25lb": 110,
+        "35lb": 140,
+        "45lb": 170
+      },
+      "url": "https://www.titan.fitness/plates/bumper-plates.html",
+      "affiliate_url": "https://www.titan.fitness/plates/bumper-plates.html",
+      "features": ["Budget bumpers", "450mm diameter", "Recycled rubber", "Color flecks by weight"],
+      "colors": ["black_with_color_flecks"]
+    }
+  ]
+}

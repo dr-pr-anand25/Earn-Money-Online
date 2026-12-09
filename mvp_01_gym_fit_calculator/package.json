@@ -1,0 +1,46 @@
+{
+  "name": "gym-fit-calculator",
+  "version": "1.0.0",
+  "description": "Home Gym Fit Calculator - Find out if equipment fits your space with verified manufacturer specs and proper clearances",
+  "main": "src/index.html",
+  "scripts": {
+    "dev": "npx serve src -l 3000",
+    "validate": "node -e \"require('./data/equipment_specs.json')\" && echo 'JSON valid'",
+    "icons": "node assets/generate-icons.js",
+    "lint:html": "npx html-validate src/index.html",
+    "lint:css": "npx stylelint src/styles.css",
+    "lint:js": "npx eslint src/*.js extension/*.js",
+    "test": "echo 'No tests yet' && exit 0",
+    "build:extension": "cd extension && zip -r ../gym-fit-extension.zip . -x '*.DS_Store' '*/node_modules/*'",
+    "deploy": "git push origin main"
+  },
+  "keywords": [
+    "home-gym",
+    "fitness",
+    "calculator",
+    "rack",
+    "equipment",
+    "pwa",
+    "chrome-extension"
+  ],
+  "author": "GymFit Calculator",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/gym-fit-calculator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/gym-fit-calculator/issues"
+  },
+  "homepage": "https://yourusername.github.io/gym-fit-calculator/",
+  "devDependencies": {
+    "sharp": "^0.33.0",
+    "html-validate": "^8.0.0",
+    "stylelint": "^16.0.0",
+    "eslint": "^8.0.0",
+    "serve": "^14.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

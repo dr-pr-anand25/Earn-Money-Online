@@ -46,9 +46,16 @@ $Html = @"
   <main class="grid">
 $($Cards -join "`n")
   </main>
+  <footer style="margin-top:48px;padding-top:20px;border-top:1px solid #e2e8f0;text-align:center;font-size:0.9rem;color:#64748b;">
+    <a href="./terms.html" style="color:#475569;margin:0 10px;">Terms</a> |
+    <a href="./privacy.html" style="color:#475569;margin:0 10px;">Privacy Policy</a> |
+    <a href="./refund.html" style="color:#475569;margin:0 10px;">Refund Policy</a> |
+    <a href="./contact.html" style="color:#475569;margin:0 10px;">Contact</a>
+  </footer>
 </body>
 </html>
 "@
 
 $Html | Set-Content -Path $IndexPath -Encoding UTF8
 Write-Host "Updated homepage hub ($IndexPath) with $($Cards.Count) live tools." -ForegroundColor Green
+

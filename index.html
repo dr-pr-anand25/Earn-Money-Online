@@ -1,161 +1,39 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Earn-Money-Online — Vetted Digital Income & Micro-SaaS Builder. Live MVPs deployed to GitHub Pages.">
-  <meta name="theme-color" content="#0f172a">
-  <title>Earn-Money-Online — Live MVP Hub</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="manifest" href="manifest.json">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free AI, SaaS &amp; Business ROI Calculators</title>
+  <meta name="description" content="Free instant calculators for AI automation ROI, SaaS churn, home gym planning, freelance rates, and e-commerce margins." />
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 960px; margin: 40px auto; padding: 0 20px; background: #f8fafc; color: #0f172a; }
+    header { text-align: center; margin-bottom: 36px; }
+    h1 { font-size: 2rem; margin-bottom: 8px; }
+    p.sub { color: #475569; font-size: 1.05rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 18px; }
+    .card { display: block; background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 20px; text-decoration: none; color: inherit; transition: transform 0.15s, box-shadow 0.15s; }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.06); border-color: #16a34a; }
+    .badge { display: inline-block; font-size: 0.72rem; font-weight: 700; background: #dcfce7; color: #166534; padding: 3px 8px; border-radius: 99px; margin-bottom: 10px; }
+    .card h3 { margin: 0 0 8px 0; font-size: 1.05rem; line-height: 1.4; }
+    .card p { margin: 0; color: #16a34a; font-weight: 600; font-size: 0.9rem; }
+  </style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container">
-      <div class="header-content">
-        <a href="/" class="logo">
-          <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
-            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
-          </svg>
-          <span class="logo-text">Earn-Money-Online</span>
-        </a>
-        <nav class="header-nav">
-          <a href="#mvps" class="nav-link">Live MVPs</a>
-          <a href="#roadmap" class="nav-link">Roadmap</a>
-          <a href="https://github.com/dr-pr-anand25/Earn-Money-Online" target="_blank" rel="noopener" class="nav-link">GitHub</a>
-        </nav>
-      </div>
-    </div>
+  <header>
+    <h1>Free Business, AI &amp; Fitness Calculators</h1>
+    <p class="sub">Instant, no-signup tools to calculate ROI, margins, and growth metrics.</p>
   </header>
-
-  <main>
-    <section class="hero">
-      <div class="container">
-        <h1>Vetted Digital Income & Micro-SaaS Builder</h1>
-        <p class="hero-subtitle">33 viable ideas ranked by ROI, build time, and India payout compatibility. Built in public — 5 waves, 25 MVPs.</p>
-        <div class="hero-stats">
-          <div class="stat">
-            <span class="stat-value" data-count="1">0</span>
-            <span class="stat-label">MVPs Live</span>
-          </div>
-          <div class="stat">
-            <span class="stat-value" data-count="25">0</span>
-            <span class="stat-label">Total Planned</span>
-          </div>
-          <div class="stat">
-            <span class="stat-value" data-count="33">0</span>
-            <span class="stat-label">Vetted Ideas</span>
-          </div>
-          <div class="stat">
-            <span class="stat-value">Wise</span>
-            <span class="stat-label">Primary Payout</span>
-          </div>
-        </div>
-        <a href="#mvps" class="btn btn-primary btn-lg">Explore Live MVPs</a>
-      </div>
-    </section>
-
-    <section id="mvps" class="mvps-section">
-      <div class="container">
-        <header class="section-header">
-          <h2>Deployed MVPs (Wave 1)</h2>
-          <p>Micro-SaaS tools, agency portfolios, and productized services — all live on GitHub Pages</p>
-        </header>
-        <div class="mvp-grid" id="mvp-grid">
-          <!-- MVPs rendered by JavaScript from monetization_config.json -->
-        </div>
-      </div>
-    </section>
-
-    <section id="roadmap" class="roadmap-section">
-      <div class="container">
-        <header class="section-header">
-          <h2>Build Roadmap — 5 Waves</h2>
-          <p>Sequential execution. Each wave unlocks the next. 25 build slots + 8 buffer for iteration.</p>
-        </header>
-        <div class="waves-container" id="waves-container">
-          <!-- Waves rendered by JavaScript -->
-        </div>
-      </div>
-    </section>
-
-    <section class="about-section">
-      <div class="container">
-        <header class="section-header">
-          <h2>How This Works</h2>
-        </header>
-        <div class="process-grid">
-          <article class="process-card">
-            <div class="process-number">1</div>
-            <h3>Scan YouTube Summaries</h3>
-            <p>106 video summaries from <code>E:\Downloads\Youtube_Summaries</code> auto-scanned daily for new income ideas.</p>
-          </article>
-          <article class="process-card">
-            <div class="process-number">2</div>
-            <h3>Ruthless Vetting</h3>
-            <p><code>realistic-monetization-vetter</code> skill rejects clickbait, scams, saturated wrappers, penny-per-hour schemes.</p>
-          </article>
-          <article class="process-card">
-            <div class="process-number">3</div>
-            <h3>Rank & Roadmap</h3>
-            <p>Viable ideas ranked by realistic ROI, build time, India payout (Wise/Stripe/LemonSqueezy), and technical leverage.</p>
-          </article>
-          <article class="process-card">
-            <div class="process-number">4</div>
-            <h3>Build MVPs in Waves</h3>
-            <p>5 MVPs per wave. Each MVP gets a folder (<code>mvp_XX_</code>), complete code, launch checklist, GitHub Pages deploy.</p>
-          </article>
-          <article class="process-card">
-            <div class="process-number">5</div>
-            <h3>Auto-Maintain & Deploy</h3>
-            <p>Daily 8 PM IST sync: new summaries → updated roadmap → regenerated hub → GitHub push. Zero manual work.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="payout-section">
-      <div class="container">
-        <header class="section-header">
-          <h2>India-Ready Payout Methods</h2>
-          <p>Configured in <code>monetization_config.json</code> — all MVPs wire to these processors</p>
-        </header>
-        <div class="payout-grid" id="payout-grid">
-          <!-- Rendered by JavaScript -->
-        </div>
-      </div>
-    </section>
+  <main class="grid">
+    <a class="card" href="./mvp_01_gym_fit_calculator/">
+      <span class="badge">FREE TOOL</span>
+      <h3>GYM FIT CALCULATOR</h3>
+      <p>Launch interactive calculator &rarr;</p>
+    </a>
+    <a class="card" href="./mvp_02_ai_prompt_roi_estimator/">
+      <span class="badge">FREE TOOL</span>
+      <h3>AI PROMPT ROI ESTIMATOR</h3>
+      <p>Launch interactive calculator &rarr;</p>
+    </a>
   </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-brand">
-          <a href="/" class="logo">
-            <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
-              <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
-            </svg>
-            <span class="logo-text">Earn-Money-Online</span>
-          </a>
-          <p>Built in public. Vetted ideas. Real code. India-compatible payouts.</p>
-        </div>
-        <nav class="footer-nav">
-          <a href="https://github.com/dr-pr-anand25/Earn-Money-Online" target="_blank" rel="noopener">GitHub Repository</a>
-          <a href="IDEAS_ROADMAP.md">Full Roadmap (Markdown)</a>
-          <a href="monetization_config.json">Monetization Config (JSON)</a>
-        </nav>
-        <div class="footer-meta">
-          <p>Last updated: <span id="last-updated">2026-12-09</span> | <a href="https://github.com/dr-pr-anand25/Earn-Money-Online/actions" target="_blank" rel="noopener">View Deploy Logs</a></p>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <script src="app.js"></script>
 </body>
 </html>

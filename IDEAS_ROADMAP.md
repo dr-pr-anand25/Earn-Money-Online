@@ -5,7 +5,7 @@
 - [x] AI Prompt ROI & Automation Agency Quote Estimator (mvp_02)
 
 ## Queued High-Intent Calculators & Micro-Tools (Auto-Built Daily)
-- [ ] SaaS Monthly Churn & Customer Lifetime Value (LTV) Calculator
+- [x] SaaS Monthly Churn & Customer Lifetime Value (LTV) Calculator
 - [ ] Freelance Hourly Rate & Retainer Pricing Calculator
 - [ ] YouTube Shorts & Long-Form RPM Revenue Estimator
 - [ ] Amazon FBA Profit Margin & Break-Even ACOS Calculator

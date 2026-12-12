@@ -28,15 +28,15 @@ Requirements:
 $Html = ""
 try {
     $Tags = Invoke-RestMethod -Uri "http://localhost:11434/api/tags" -TimeoutSec 3
-    $Model = if ($Tags.models.Count -gt 0) { $Tags.models[0].name } else { "qwen2.5-coder:7b" }
+    $Model = if ($Tags.models.Count -gt 0) { ($Tags.models | Sort-Object size | Select-Object -First 1).name } else { "qwen2.5-coder:7b" }
     Write-Host "Generating tool with Ollama ($Model)..." -ForegroundColor Cyan
     $Body = @{ model = $Model; prompt = $Prompt; stream = $false } | ConvertTo-Json -Depth 4
-    $Resp = Invoke-RestMethod -Uri "http://localhost:11434/api/generate" -Method Post -Body $Body -ContentType "application/json" -TimeoutSec 240
+    $Resp = Invoke-RestMethod -Uri "http://localhost:11434/api/generate" -Method Post -Body $Body -ContentType "application/json" -TimeoutSec 300
     $Html = $Resp.response
 } catch {
     Write-Host "Ollama unavailable; trying LM Studio on localhost:1234..." -ForegroundColor Yellow
     $Body = @{ messages = @(@{ role = "user"; content = $Prompt }); temperature = 0.4 } | ConvertTo-Json -Depth 5
-    $Resp = Invoke-RestMethod -Uri "http://localhost:1234/v1/chat/completions" -Method Post -Body $Body -ContentType "application/json" -TimeoutSec 240
+    $Resp = Invoke-RestMethod -Uri "http://localhost:1234/v1/chat/completions" -Method Post -Body $Body -ContentType "application/json" -TimeoutSec 300
     $Html = $Resp.choices[0].message.content
 }
 
@@ -58,3 +58,4 @@ $Html | Set-Content -Path (Join-Path $OutFolder "index.html") -Encoding UTF8
 $Lines[$TargetIdx] = $Lines[$TargetIdx] -replace '\[\s\]', '[x]'
 $Lines | Set-Content -Path $RoadmapPath -Encoding UTF8
 Write-Host "Created $OutFolder\index.html successfully." -ForegroundColor Green
+

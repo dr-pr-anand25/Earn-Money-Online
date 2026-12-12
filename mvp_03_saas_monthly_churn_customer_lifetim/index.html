@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SaaS Monthly Churn & LTV Calculator</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f4f4f4;
+  }
+  .container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  button {
+    background-color: #4caf50;
+    color: white;
+    cursor: pointer;
+  }
+  button:hover {
+    background-color: #45a049;
+  }
+  #result {
+    margin-top: 20px;
+    font-size: 1.2em;
+    color: #333;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>SaaS Monthly Churn & LTV Calculator</h1>
+  <input type="number" id="monthly_revenue" placeholder="Monthly Revenue">
+  <input type="number" id="churn_rate" placeholder="Churn Rate (%)">
+  <button id="calculate">Calculate</button>
+  <div id="result"></div>
+  <button id="cta-link" href="#">Get Started</button>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    fetch('../monetization_config.json')
+      .then(response => response.json())
+      .then(cfg => {
+        document.getElementById('cta-link').href = cfg.products.mvp_02.checkout_url;
+      });
+
+    document.getElementById('calculate').addEventListener('click', () => {
+      const monthlyRevenue = parseFloat(document.getElementById('monthly_revenue').value);
+      const churnRate = parseFloat(document.getElementById('churn_rate').value);
+      if (!isNaN(monthlyRevenue) && !isNaN(churnRate)) {
+        const churnRateDecimal = churnRate / 100;
+        const monthlyChurn = monthlyRevenue * churnRateDecimal;
+        const ltv = monthlyRevenue / churnRateDecimal;
+        document.getElementById('result').textContent = `Monthly Churn: $${monthlyChurn.toFixed(2)}\nLifetime Value (LTV): $${ltv.toFixed(2)}`;
+      } else {
+        document.getElementById('result').textContent = 'Please enter valid numbers.';
+      }
+    });
+  });
+</script>
+</body>
+</html>

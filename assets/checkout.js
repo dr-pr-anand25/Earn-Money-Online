@@ -1,6 +1,11 @@
 ﻿(function () {
-  const isFitness = /gym|fit|calorie|macro|workout/i.test(window.location.pathname + document.title);
-  const productKey = isFitness ? "fitness" : "business_ai";
+  const ctx = (window.location.pathname + " " + document.title).toLowerCase();
+  let productKey = "business_ai";
+  if (/gym|fit|calorie|macro|workout/.test(ctx)) {
+    productKey = "fitness";
+  } else if (/open.?source|docusign|security|vibecode|speed.?to.?lead|invoice|sop|missed.?call|geo|aeo/.test(ctx)) {
+    productKey = "open_source_playbook";
+  }
 
   fetch("../monetization_config.json")
     .then(r => r.json())

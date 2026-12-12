@@ -1,19 +1,26 @@
 ﻿{
-  "studio_name": "AnonTools Studio",
-  "products": {
-    "fitness": {
-      "title": "90-Day Home Gym Blueprint & Macro Guide",
-      "usd_price": "",
-      "inr_price": "₹499",
-      "dodo_checkout_url": "https://dodopayments.com",
-      "razorpay_checkout_url": "https://rzp.io"
-    },
-    "business_ai": {
-      "title": "AI Agency & SaaS Proposal + Pricing Toolkit",
-      "usd_price": "",
-      "inr_price": "₹999",
-      "dodo_checkout_url": "https://dodopayments.com",
-      "razorpay_checkout_url": "https://rzp.io"
-    }
-  }
+    "studio_name":  "AnonTools Studio",
+    "products":  {
+                     "fitness":  {
+                                     "title":  "90-Day Home Gym Blueprint \u0026 Macro Guide",
+                                     "usd_price":  "",
+                                     "inr_price":  "₹499",
+                                     "dodo_checkout_url":  "https://dodopayments.com",
+                                     "razorpay_checkout_url":  "https://rzp.io"
+                                 },
+                     "business_ai":  {
+                                         "title":  "AI Agency \u0026 SaaS Proposal + Pricing Toolkit",
+                                         "usd_price":  "",
+                                         "inr_price":  "₹999",
+                                         "dodo_checkout_url":  "https://dodopayments.com",
+                                         "razorpay_checkout_url":  "https://rzp.io"
+                                     },
+                     "open_source_playbook":  {
+                                                  "title":  "Zero-Subscription Open-Source AI Automation Playbook",
+                                                  "usd_price":  "",
+                                                  "inr_price":  "₹799",
+                                                  "dodo_checkout_url":  "https://dodopayments.com",
+                                                  "razorpay_checkout_url":  "https://rzp.io"
+                                              }
+                 }
 }

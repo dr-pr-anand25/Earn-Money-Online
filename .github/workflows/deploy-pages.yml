@@ -15,17 +15,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Stage Root Hub and All MVPs
+      - name: Stage Root Hub, Assets, Compliance Pages, and All MVPs
         run: |
           mkdir -p _site
-          cp index.html _site/
+          cp *.html _site/ 2>/dev/null || true
           [ -f monetization_config.json ] && cp monetization_config.json _site/ || true
+          [ -f sitemap.xml ] && cp sitemap.xml _site/ || true
+          [ -f robots.txt ] && cp robots.txt _site/ || true
+          [ -d assets ] && cp -r assets _site/ || true
           for d in mvp_*/; do
             [ -d "$d" ] && cp -r "$d" "_site/$d"
           done
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
-
